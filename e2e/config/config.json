@@ -1,0 +1,18 @@
+{
+  "baseUrl": "https://vpp-cms-qa-demo.inseincvirtuals.com/?isReal=false&languageCode=en-GB&gameCode=GENERIC-GAME&currencyCode=XXX&extraData=Platformtype%3dd%26operatorCode%3d177",
+  "selectors": {
+    "betSlip": ".bet-slip-container",
+    "winLoseIndicator": ".result-indicator",
+    "historyTable": ".bet-history tbody",
+    "dynamicUiElements": [".event-list", ".odds-button", ".settlement-notification"]
+  },
+  "visualThreshold": 0.05,
+  "devices": {
+    "android": "Pixel 5",
+    "ios": "iPhone 14"
+  },
+  "apiEndpoints": {
+    "settlements": "/api/settlements",
+    "history": "/api/bet-history"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "vpp_cms_pw",
+  "version": "1.0.0",
+  "description": "Configure CMS and one click deployment for VPP",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jojoseph/VPP_CMS_PW.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jojoseph/VPP_CMS_PW/issues"
+  },
+  "homepage": "https://github.com/jojoseph/VPP_CMS_PW#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.4.0",
+    "@types/pngjs": "^6.0.5",
+    "@visual-regression-tracker/agent-playwright": "^5.3.1"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.6.0",
+    "axios": "^1.13.6",
+    "cross-env": "^10.1.0",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.3.1",
+    "faker-js": "^1.0.0",
+    "jest-image-snapshot": "^6.5.2",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "zod": "^4.3.6"
+  }
+}
