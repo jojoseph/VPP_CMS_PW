@@ -1,0 +1,48 @@
+{
+  "environments": {
+    "Demo": "https://vpp-cms-qa-demo.inseincvirtuals.com/",
+    "QA1": "https://vpp-cms-qa1-demo.inseincvirtuals.com/",
+    "QA2": "http://qa2",
+    "Prod": "http://prod"
+  },
+  "operators": [
+    {
+      "operatorName": "Betfair",
+      "configurations": [
+        {
+          "name": "Desktop EN-GB GBP op177",
+          "languageCode": "en-GB",
+          "currencyCode": "GBP",
+          "operatorCode": "177",
+          "platform": "d"
+        },
+        {
+          "name": "Mobile ES-ES EUR op177",
+          "languageCode": "es-ES",
+          "currencyCode": "EUR",
+          "operatorCode": "177",
+          "platform": "m"
+        }
+      ]
+    },
+    {
+      "operatorName": "NoviBet",
+      "configurations": [
+        {
+          "name": "Desktop EN-GB GBP op177",
+          "languageCode": "en-GB",
+          "currencyCode": "GBP",
+          "operatorCode": "144",
+          "platform": "d"
+        },
+        {
+          "name": "Mobile ES-ES EUR op177",
+          "languageCode": "es-ES",
+          "currencyCode": "EUR",
+          "operatorCode": "144",
+          "platform": "m"
+        }
+      ]
+    }
+  ]
+}
